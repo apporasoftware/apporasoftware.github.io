@@ -8,9 +8,9 @@
 
     <title>Appora Typing Master | Typing Master Download </title>
 
-    <meta name="description" content="Free download typing tutor and typing master for Windows PC. Practice touch typing, improve WPM speed and accuracy with Appora Typing Master.">
+    <meta name="description" content="Free download typing tutor and typing master for Windows PC. Also get Appora Al-Quran for Windows with Surahs, Juz, translation, audio recitation, search, and bookmarks.">
 
-    <meta name="keywords" content="free download typing tutor, typing master, typing tutor, free typing master download, typing master free download, typing practice software, touch typing tutor, Windows typing app, Appora Typing Master, Appora Al-Quran, Quran software for Windows">
+    <meta name="keywords" content="free download typing tutor, typing master, typing tutor, free typing master download, typing master free download, typing practice software, touch typing tutor, Windows typing app, Appora Typing Master, Appora Al-Quran, quran, quran software for windows">
 
     <meta name="robots" content="index, follow">
 
@@ -21,25 +21,28 @@
     <meta property="og:url" content="https://apporasoftware.github.io/">
     <meta property="og:type" content="website">
 
-    <!-- Appora Software Favicon (Preserved) -->
+    <!-- Appora Company Favicon (Unchanged) -->
     <link rel="icon" type="image/png" href="/logo.png">
     <link rel="shortcut icon" type="image/png" href="/logo.png">
     <link rel="apple-touch-icon" href="/logo.png">
 
-    <!-- Structured Data for Site Name & Software Apps -->
+    <!-- Structured Data for Site Name & Software List -->
     <script type="application/ld+json">
     [
       {
         "@context": "https://schema.org",
         "@type": "WebSite",
         "name": "Appora Software",
-        "alternateName": ["Appora Typing Master", "Typing Master", "Typing Tutor", "Appora Al-Quran"],
+        "alternateName": ["Appora Typing Master", "Typing Master", "Typing Tutor", "Appora Al-Quran", "Quran"],
         "url": "https://apporasoftware.github.io/"
       },
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
         "name": "Appora Typing Master — Free Typing Tutor",
+        "url": "https://apporasoftware.github.io/#typing-master",
+        "downloadUrl": "https://github.com/apporasoftware/apporasoftware.github.io/releases/tag/v1.1.0",
+        "softwareVersion": "1.1.0",
         "operatingSystem": "Windows",
         "applicationCategory": "EducationalApplication",
         "description": "Free download typing tutor and typing master software for Windows to practice touch typing, WPM speed, and keyboard accuracy.",
@@ -53,7 +56,8 @@
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
         "name": "Appora Al-Quran",
-        "url": "https://github.com/apporasoftware/apporalquran.github.io/releases/tag/v1.0.0",
+        "alternateName": ["Quran", "Al-Quran"],
+        "url": "https://apporasoftware.github.io/#appora-al-quran",
         "downloadUrl": "https://github.com/apporasoftware/apporalquran.github.io/releases/tag/v1.0.0",
         "softwareVersion": "1.0.0",
         "operatingSystem": "Windows",
@@ -308,9 +312,15 @@
             color: var(--primary);
         }
 
-        /* Software */
+        /* Software List */
         .software {
             padding: 65px 0 80px;
+        }
+
+        .software-list {
+            display: flex;
+            flex-direction: column;
+            gap: 32px;
         }
 
         .software-card {
@@ -321,11 +331,6 @@
             grid-template-columns: 1fr 1.3fr;
             box-shadow: 0 10px 35px rgba(0,0,0,0.06);
             border: 1px solid #e1ebe4;
-            margin-bottom: 32px;
-        }
-
-        .software-card:last-child {
-            margin-bottom: 0;
         }
 
         .software-visual {
@@ -351,14 +356,7 @@
             font-size: 54px;
             font-weight: 800;
             box-shadow: 0 10px 35px #0003;
-            overflow: hidden;
             background: rgba(255, 255, 255, 0.08);
-        }
-
-        .software-card-img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
         }
 
         .version-badge {
@@ -407,18 +405,21 @@
         .download-row {
             display: flex;
             align-items: center;
-            gap: 14px;
+            gap: 12px;
             flex-wrap: wrap;
         }
 
-        .app-download-icon {
-            width: 48px;
-            height: 48px;
+        .quran-badge-icon {
+            width: 46px;
+            height: 46px;
             border-radius: 10px;
-            object-fit: cover;
-            border: 1px solid #d4e6da;
-            background: #f2f8f4;
-            padding: 3px;
+            background: #e9f6ee;
+            border: 1px solid #c5e3d0;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary);
+            flex-shrink: 0;
         }
 
         .download-btn {
@@ -427,20 +428,11 @@
             padding: 13px 25px;
             display: inline-flex;
             align-items: center;
-            gap: 10px;
+            gap: 9px;
             border-radius: 8px;
             text-decoration: none;
             font-weight: 700;
             transition: 0.3s;
-        }
-
-        .btn-icon {
-            width: 24px;
-            height: 24px;
-            border-radius: 5px;
-            object-fit: cover;
-            background: #ffffff;
-            padding: 2px;
         }
 
         .download-btn:hover {
@@ -596,16 +588,16 @@
         </h1>
 
         <p>
-            Free download typing tutor and typing master for Windows PC. Practice touch typing, typing master free download lessons, speed tests, and accuracy drills with Appora Typing Master.
+            Free download typing tutor and typing master for Windows PC. Practice touch typing, typing master free download lessons, speed tests, and accuracy drills with Appora Typing Master — plus Appora Al-Quran for Windows.
         </p>
 
         <div class="hero-buttons">
-            <a href="#software" class="btn btn-primary">
+            <a href="#typing-master" class="btn btn-primary">
                 Free Download Typing Tutor
             </a>
 
-            <a href="#about" class="btn btn-outline">
-                About Typing Master
+            <a href="#appora-al-quran" class="btn btn-outline">
+                Appora Al-Quran
             </a>
         </div>
     </div>
@@ -618,125 +610,137 @@
         <div class="container">
             <div class="section-heading">
                 <h2>About This Typing Tutor &amp; Software</h2>
-                <p>Free typing master and typing tutor tools for everyday Windows users.</p>
+                <p>Free typing master, Quran software, and practice tools for everyday Windows users.</p>
             </div>
 
             <div class="about-card">
-                <h3>Typing Master &amp; Typing Tutor for Windows</h3>
+                <h3>Typing Master &amp; Software Suite for Windows</h3>
 
                 <p>
-                    Whether you are searching for a typing tutor, typing master, free typing master download, or a free download typing tutor for your computer, Appora Typing Master gives you a simple and practical Windows typing practice application to build speed and accuracy.
+                    Whether you are searching for a typing tutor, typing master, free typing master download, or a free download typing tutor for your computer, Appora Typing Master gives you a simple Windows typing practice application—alongside Appora Al-Quran for reading the Holy Quran on Windows.
                 </p>
 
                 <div class="urdu-text">
-                    <strong>ٹائپنگ ماسٹر اور ٹائپنگ ٹیوٹر</strong>
+                    <strong>ٹائپنگ ماسٹر اور ونڈوز سافٹ ویئرز</strong>
                     <p>
-                        اگر آپ کمپیوٹر کے لیے مفت ٹائپنگ ٹیوٹر یا ٹائپنگ ماسٹر ڈاؤن لوڈ تلاش کر رہے ہیں، تو یہ ونڈوز ایپلی کیشن ٹائپنگ کی رفتار اور درستگی بہتر بنانے کے لیے تیار کی گئی ہے۔
+                        اگر آپ کمپیوٹر کے لیے مفت ٹائپنگ ٹیوٹر یا ٹائپنگ ماسٹر ڈاؤن لوڈ تلاش کر رہے ہیں، تو یہ ونڈوز ایپلی کیشن ٹائپنگ کی رفتار اور درستگی بہتر بنانے کے لیے تیار کی گئی ہے، اور اس کے ساتھ ونڈوز کے لیے ایپورا القرآن بھی دستیاب ہے۔
                     </p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Software -->
+    <!-- Software List -->
     <section class="software" id="software">
         <div class="container">
             <div class="section-heading">
                 <h2>Our Software — Free Downloads</h2>
-                <p>Download our free Windows applications directly from GitHub Releases.</p>
+                <p>Browse our Windows software list and download directly from GitHub Releases.</p>
             </div>
 
-            <!-- Typing Master Card (Preserved) -->
-            <div class="software-card">
-                <div class="software-visual">
-                    <div class="software-icon">
-                        AT
-                    </div>
-                    <span class="version-badge">v1.1.0 • Free Typing Tutor</span>
-                </div>
-
-                <div class="software-info">
-                    <h3>Appora Typing Master — Free Typing Tutor</h3>
-
-                    <p>
-                        Use this typing master and typing tutor software to practice touch typing, check WPM typing speed, improve accuracy, and train on numeric keypads. Ideal for beginners, students, and anyone looking for a free typing master download.
-                    </p>
-
-                    <div class="features">
-                        <div class="feature">
-                            <span>✓</span> Free Typing Tutor Lessons
+            <div class="software-list">
+                <!-- 1. Typing Master Card (No extra app logo added) -->
+                <article class="software-card" id="typing-master">
+                    <div class="software-visual">
+                        <div class="software-icon">
+                            AT
                         </div>
-
-                        <div class="feature">
-                            <span>✓</span> Typing Master Speed &amp; Accuracy
-                        </div>
-
-                        <div class="feature">
-                            <span>✓</span> Touch Typing Practice
-                        </div>
-
-                        <div class="feature">
-                            <span>✓</span> NumPad &amp; Word Drills
-                        </div>
+                        <span class="version-badge">v1.1.0 • Free Typing Tutor</span>
                     </div>
 
-                    <a
-                        href="https://github.com/apporasoftware/apporasoftware.github.io/releases/tag/v1.1.0"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="download-btn">
-                        Free Download Typing Tutor (v1.1.0) ↓
-                    </a>
-                </div>
-            </div>
+                    <div class="software-info">
+                        <h3>Appora Typing Master — Free Typing Tutor</h3>
 
-            <!-- Appora Al-Quran Card (Added with Icon beside Download Button) -->
-            <div class="software-card" id="appora-al-quran">
-                <div class="software-visual">
-                    <div class="software-icon">
-                        <img src="/quran-icon.png" alt="Appora Al-Quran Icon" class="software-card-img">
-                    </div>
-                    <span class="version-badge">v1.0.0 • Windows Quran App</span>
-                </div>
+                        <p>
+                            Use this typing master and typing tutor software to practice touch typing, check WPM typing speed, improve accuracy, and train on numeric keypads. Ideal for beginners, students, and anyone looking for a free typing master download.
+                        </p>
 
-                <div class="software-info">
-                    <h3>Appora Al-Quran — Windows Quran Software</h3>
+                        <div class="features">
+                            <div class="feature">
+                                <span>✓</span> Free Typing Tutor Lessons
+                            </div>
 
-                    <p>
-                        A clean, lightweight Windows desktop Quran application built in C# for reading Surahs and Juz, following translation, listening to audio recitation, searching verses, and saving bookmarks.
-                    </p>
+                            <div class="feature">
+                                <span>✓</span> Typing Master Speed &amp; Accuracy
+                            </div>
 
-                    <div class="features">
-                        <div class="feature">
-                            <span>✓</span> Complete Surahs &amp; Juz
+                            <div class="feature">
+                                <span>✓</span> Touch Typing Practice
+                            </div>
+
+                            <div class="feature">
+                                <span>✓</span> NumPad &amp; Word Drills
+                            </div>
                         </div>
-
-                        <div class="feature">
-                            <span>✓</span> Translation &amp; Reading
-                        </div>
-
-                        <div class="feature">
-                            <span>✓</span> Audio Recitation Support
-                        </div>
-
-                        <div class="feature">
-                            <span>✓</span> Search &amp; Bookmarks
-                        </div>
-                    </div>
-
-                    <div class="download-row">
-                        <img src="/quran-icon.png" alt="Appora Al-Quran" class="app-download-icon">
 
                         <a
-                            href="https://github.com/apporasoftware/apporalquran.github.io/releases/tag/v1.0.0"
+                            href="https://github.com/apporasoftware/apporasoftware.github.io/releases/tag/v1.1.0"
                             target="_blank"
                             rel="noopener noreferrer"
                             class="download-btn">
-                            <img src="/quran-icon.png" alt="" class="btn-icon">
-                            <span>Download Appora Al-Quran (v1.0.0) ↓</span>
+                            Free Download Typing Tutor (v1.1.0) ↓
                         </a>
                     </div>
-                </div>
+                </article>
+
+                <!-- 2. Appora Al-Quran Card (With dedicated Quran icon beside button) -->
+                <article class="software-card" id="appora-al-quran">
+                    <div class="software-visual">
+                        <div class="software-icon" aria-label="Appora Al-Quran">
+                            <svg width="68" height="68" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M2 4.5C2 3.67 2.67 3 3.5 3H10a2 2 0 0 1 2 2v15.5a1.5 1.5 0 0 0-1.5-1.5H3.5A1.5 1.5 0 0 0 2 20.5v-16Z"/>
+                                <path d="M22 4.5c0-.83-.67-1.5-1.5-1.5H14a2 2 0 0 0-2 2v15.5a1.5 1.5 0 0 1 1.5-1.5h7a1.5 1.5 0 0 1 1.5 1.5v-16Z"/>
+                                <circle cx="7" cy="9" r="1.2"/>
+                                <path d="M16.5 8.5h2.5"/>
+                                <path d="M16.5 12h2.5"/>
+                            </svg>
+                        </div>
+                        <span class="version-badge">v1.0.0 • Windows Quran App</span>
+                    </div>
+
+                    <div class="software-info">
+                        <h3>Appora Al-Quran — Quran Software for Windows</h3>
+
+                        <p>
+                            Appora Al-Quran is a clean, lightweight Windows desktop Quran application built in C# for reading Surahs and Juz, following translation, listening to audio recitation, searching verses, and saving bookmarks.
+                        </p>
+
+                        <div class="features">
+                            <div class="feature">
+                                <span>✓</span> Complete Surahs &amp; Juz
+                            </div>
+
+                            <div class="feature">
+                                <span>✓</span> Translation &amp; Reading
+                            </div>
+
+                            <div class="feature">
+                                <span>✓</span> Audio Recitation Support
+                            </div>
+
+                            <div class="feature">
+                                <span>✓</span> Search &amp; Bookmarks
+                            </div>
+                        </div>
+
+                        <div class="download-row">
+                            <span class="quran-badge-icon" title="Appora Al-Quran" aria-label="Appora Al-Quran Icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M2 4.5C2 3.67 2.67 3 3.5 3H10a2 2 0 0 1 2 2v15.5a1.5 1.5 0 0 0-1.5-1.5H3.5A1.5 1.5 0 0 0 2 20.5v-16Z"/>
+                                    <path d="M22 4.5c0-.83-.67-1.5-1.5-1.5H14a2 2 0 0 0-2 2v15.5a1.5 1.5 0 0 1 1.5-1.5h7a1.5 1.5 0 0 1 1.5 1.5v-16Z"/>
+                                </svg>
+                            </span>
+
+                            <a
+                                href="https://github.com/apporasoftware/apporalquran.github.io/releases/tag/v1.0.0"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="download-btn">
+                                <span>Download Appora Al-Quran (v1.0.0) ↓</span>
+                            </a>
+                        </div>
+                    </div>
+                </article>
             </div>
         </div>
     </section>
@@ -745,8 +749,8 @@
     <section class="benefits" id="benefits">
         <div class="container">
             <div class="section-heading">
-                <h2>Why Use This Typing Master?</h2>
-                <p>Simple typing practice designed for steady improvement.</p>
+                <h2>Why Use Appora Software?</h2>
+                <p>Simple, practical tools designed for steady everyday use.</p>
             </div>
 
             <div class="benefit-grid">
@@ -760,9 +764,9 @@
 
                 <div class="benefit-card">
                     <div class="symbol">◆</div>
-                    <h3>Free Typing Practice</h3>
+                    <h3>Free Windows Apps</h3>
                     <p>
-                        Lightweight Windows software built for daily typing speed and accuracy practice.
+                        Lightweight Windows software built for daily typing practice and Quran reading.
                     </p>
                 </div>
 
@@ -782,7 +786,7 @@
 <!-- Footer -->
 <footer>
     <h3>APPORA SOFTWARE</h3>
-    <p>Free Typing Tutor &amp; Typing Master for Windows.</p>
+    <p>Free Typing Tutor, Typing Master &amp; Windows Software.</p>
     <p>© 2026 Appora Software. All Rights Reserved.</p>
 </footer>
 
