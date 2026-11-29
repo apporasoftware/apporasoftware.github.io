@@ -10,7 +10,7 @@
 
     <meta name="description" content="Free download typing tutor and typing master for Windows PC. Practice touch typing, improve WPM speed and accuracy with Appora Typing Master.">
 
-    <meta name="keywords" content="free download typing tutor, typing master, typing tutor, free typing master download, typing master free download, typing practice software, touch typing tutor, Windows typing app, Appora Typing Master">
+    <meta name="keywords" content="free download typing tutor, typing master, typing tutor, free typing master download, typing master free download, typing practice software, touch typing tutor, Windows typing app, Appora Typing Master, Appora Al-Quran, Quran software for Windows">
 
     <meta name="robots" content="index, follow">
 
@@ -26,14 +26,14 @@
     <link rel="shortcut icon" type="image/png" href="/logo.png">
     <link rel="apple-touch-icon" href="/logo.png">
 
-    <!-- Structured Data for Site Name & Software App -->
+    <!-- Structured Data for Site Name & Software Apps -->
     <script type="application/ld+json">
     [
       {
         "@context": "https://schema.org",
         "@type": "WebSite",
         "name": "Appora Software",
-        "alternateName": ["Appora Typing Master", "Typing Master", "Typing Tutor"],
+        "alternateName": ["Appora Typing Master", "Typing Master", "Typing Tutor", "Appora Al-Quran"],
         "url": "https://apporasoftware.github.io/"
       },
       {
@@ -43,6 +43,22 @@
         "operatingSystem": "Windows",
         "applicationCategory": "EducationalApplication",
         "description": "Free download typing tutor and typing master software for Windows to practice touch typing, WPM speed, and keyboard accuracy.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Appora Al-Quran",
+        "url": "https://github.com/apporasoftware/apporalquran.github.io/releases/tag/v1.0.0",
+        "downloadUrl": "https://github.com/apporasoftware/apporalquran.github.io/releases/tag/v1.0.0",
+        "softwareVersion": "1.0.0",
+        "operatingSystem": "Windows",
+        "applicationCategory": "EducationalApplication",
+        "description": "Windows Quran application built in C# for reading Surahs and Juz, translation, audio recitation, search, and bookmarks.",
         "offers": {
           "@type": "Offer",
           "price": "0",
@@ -305,6 +321,11 @@
             grid-template-columns: 1fr 1.3fr;
             box-shadow: 0 10px 35px rgba(0,0,0,0.06);
             border: 1px solid #e1ebe4;
+            margin-bottom: 32px;
+        }
+
+        .software-card:last-child {
+            margin-bottom: 0;
         }
 
         .software-visual {
@@ -585,10 +606,11 @@
     <section class="software" id="software">
         <div class="container">
             <div class="section-heading">
-                <h2>Typing Master Free Download</h2>
-                <p>Download this free typing tutor and typing practice application for Windows.</p>
+                <h2>Our Software — Free Downloads</h2>
+                <p>Download our free Windows applications directly from GitHub Releases.</p>
             </div>
 
+            <!-- Typing Master Card (Preserved) -->
             <div class="software-card">
                 <div class="software-visual">
                     <div class="software-icon">
@@ -628,6 +650,50 @@
                         rel="noopener noreferrer"
                         class="download-btn">
                         Free Download Typing Tutor (v1.1.0) ↓
+                    </a>
+                </div>
+            </div>
+
+            <!-- Appora Al-Quran Card (Added) -->
+            <div class="software-card" id="appora-al-quran">
+                <div class="software-visual">
+                    <div class="software-icon">
+                        AQ
+                    </div>
+                    <span class="version-badge">v1.0.0 • Windows Quran App</span>
+                </div>
+
+                <div class="software-info">
+                    <h3>Appora Al-Quran — Windows Quran Software</h3>
+
+                    <p>
+                        A clean, lightweight Windows desktop Quran application built in C# for reading Surahs and Juz, following translation, listening to audio recitation, searching verses, and saving bookmarks.
+                    </p>
+
+                    <div class="features">
+                        <div class="feature">
+                            <span>✓</span> Complete Surahs &amp; Juz
+                        </div>
+
+                        <div class="feature">
+                            <span>✓</span> Translation &amp; Reading
+                        </div>
+
+                        <div class="feature">
+                            <span>✓</span> Audio Recitation Support
+                        </div>
+
+                        <div class="feature">
+                            <span>✓</span> Search &amp; Bookmarks
+                        </div>
+                    </div>
+
+                    <a
+                        href="https://github.com/apporasoftware/apporalquran.github.io/releases/tag/v1.0.0"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="download-btn">
+                        Download Appora Al-Quran (v1.0.0) ↓
                     </a>
                 </div>
             </div>
