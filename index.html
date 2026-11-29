@@ -21,7 +21,7 @@
     <meta property="og:url" content="https://apporasoftware.github.io/">
     <meta property="og:type" content="website">
 
-    <!-- Appora Software Favicon -->
+    <!-- Appora Software Favicon (Preserved) -->
     <link rel="icon" type="image/png" href="/logo.png">
     <link rel="shortcut icon" type="image/png" href="/logo.png">
     <link rel="apple-touch-icon" href="/logo.png">
@@ -351,6 +351,14 @@
             font-size: 54px;
             font-weight: 800;
             box-shadow: 0 10px 35px #0003;
+            overflow: hidden;
+            background: rgba(255, 255, 255, 0.08);
+        }
+
+        .software-card-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
         }
 
         .version-badge {
@@ -396,15 +404,43 @@
             margin-right: 7px;
         }
 
+        .download-row {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        .app-download-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: 10px;
+            object-fit: cover;
+            border: 1px solid #d4e6da;
+            background: #f2f8f4;
+            padding: 3px;
+        }
+
         .download-btn {
             background: var(--secondary);
             color: white;
             padding: 13px 25px;
-            display: inline-block;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
             border-radius: 8px;
             text-decoration: none;
             font-weight: 700;
             transition: 0.3s;
+        }
+
+        .btn-icon {
+            width: 24px;
+            height: 24px;
+            border-radius: 5px;
+            object-fit: cover;
+            background: #ffffff;
+            padding: 2px;
         }
 
         .download-btn:hover {
@@ -654,11 +690,11 @@
                 </div>
             </div>
 
-            <!-- Appora Al-Quran Card (Added) -->
+            <!-- Appora Al-Quran Card (Added with Icon beside Download Button) -->
             <div class="software-card" id="appora-al-quran">
                 <div class="software-visual">
                     <div class="software-icon">
-                        AQ
+                        <img src="/quran-icon.png" alt="Appora Al-Quran Icon" class="software-card-img">
                     </div>
                     <span class="version-badge">v1.0.0 • Windows Quran App</span>
                 </div>
@@ -688,13 +724,18 @@
                         </div>
                     </div>
 
-                    <a
-                        href="https://github.com/apporasoftware/apporalquran.github.io/releases/tag/v1.0.0"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="download-btn">
-                        Download Appora Al-Quran (v1.0.0) ↓
-                    </a>
+                    <div class="download-row">
+                        <img src="/quran-icon.png" alt="Appora Al-Quran" class="app-download-icon">
+
+                        <a
+                            href="https://github.com/apporasoftware/apporalquran.github.io/releases/tag/v1.0.0"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="download-btn">
+                            <img src="/quran-icon.png" alt="" class="btn-icon">
+                            <span>Download Appora Al-Quran (v1.0.0) ↓</span>
+                        </a>
+                    </div>
                 </div>
             </div>
         </div>
